@@ -2,4 +2,8 @@
 
 ### A BIDS app for exploring BIDS compliant data
 
+Wiki table of contents
+1. What is BIDSInspec?
+2. What problem does BIDSInspec solve?
+3. What is the design idea for BIDSInspec?
 
