@@ -32,7 +32,7 @@ BIDS Converter Tools
 * This hackathon project will consist of two end products: 1. BIDS directory report, 2. BIDS protocol validator
 * Due to time constraints we will focus on creating the BIDS directory report app
 #### Create Github Repository
-#### Poetry setup
+#### Initialize Poetry setup
 ***
 #### Learn more about:
 * [Argparse](https://docs.python.org/3/library/argparse.html) for the command line tool that will be used to specify inputs for our tool
@@ -43,6 +43,7 @@ BIDS Converter Tools
 * [Accession Number ds004730](https://openneuro.org/datasets/ds004730/versions/1.0.0) [N=10]
 * [Accession Number ds001705](https://openneuro.org/datasets/ds001705/versions/1.0.1) [N=5]
 #### Create Wiki
+#### Establish milestones and issues
 #### Explore report creation implementation
 # Day 4
 
