@@ -3,6 +3,11 @@
 * A.P. lay the foundation for BIDSInspec when she pitched her hackproject idea to the NeuroHackademy attendees, at the time the hackproject was called bids-reports and a Slack channel was created for members to join.
 * N.O. joined the #bids-reports channel and met with A.P. over Zoom to brainstorm ideas and start the journey towards the creation of BIDSInspec.
 * Members were assigned tasks based on expertise.
+#### Implementation discussions
+* Option #1: Should this tool be added to a new BIDS app?
+* Option #2: Should this tool be added to a BIDS conversion tool (i.e., d2b or dsm2bids)?
+#### Preliminary testing
+* Python bids validator only validates file name (not full bids directory validation)
 ***
 #### Helpful resources for beginners to review:
 Brain Imaging Data Structure (BIDS)
