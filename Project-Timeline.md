@@ -31,6 +31,7 @@ BIDS Converter Tools
 #### Minimally Viable Product (MVP)
 * This hackathon project will consist of two end products: 1. BIDS directory report, 2. BIDS protocol validator
 * Due to time constraints we will focus on creating the BIDS directory report app
+#### Create Github Repository
 #### Poetry setup
 ***
 #### Learn more about:
