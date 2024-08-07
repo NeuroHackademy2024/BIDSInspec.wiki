@@ -1,0 +1,2 @@
+# What is BIDSInspec?
+When preparing to run your neuroimaging experiments it is important to understand the data you have available within your BIDS compliant dataset. BIDSInspec is a python library that will help you 1. inspect the data that is within your BIDS directory and provide an output summary report, and 2. provide a tool that will assist with protocol validation for your BIDS directory.
