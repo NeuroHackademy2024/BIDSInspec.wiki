@@ -6,6 +6,10 @@
 #### Implementation discussions
 * Option #1: Should this tool be added to a new BIDS app?
 * Option #2: Should this tool be added to a BIDS conversion tool (i.e., d2b or dsm2bids)?
+##### Reports
+Discussed where the report should be saved. Can we save the report in the root of the BIDS directory? Will this cause BIDS validation to fail? Will this report interfere with BIDS prep apps?
+##### Protocol validation
+The idea behind this is similar to having a BIDS config file
 #### Preliminary testing
 * Python bids validator only validates file name (not full bids directory validation)
 ***
