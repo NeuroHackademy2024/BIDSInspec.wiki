@@ -13,8 +13,9 @@ When preparing to run your neuroimaging experiments it is important to understan
 BIDSInspec began as a hackproject by A.P. and N.O. for the 2024 NeuroHackademy. 
 
 # What problem does BIDSInspec solve?
+A problem that arises when preparing neuroimaging study designs is the heterogeneity that exists in MRI session acquisitions within and across institution sites.  
 BIDSInspec is being designed to do the following:
-* Explore BIDS directories
+* Explore BIDS directories by specific features (e.g., scanner type, magnetic field strength, acquisition time, etc.)
 * Create summary reports for files within directories 
 * Enable researchers validate project protocols
 
