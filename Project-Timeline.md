@@ -11,6 +11,12 @@ Brain Imaging Data Structure (BIDS)
 * [Starter kit](https://bids-standard.github.io/bids-starter-kit/)
 * [more BIDS introduction](https://andysbrainbook.readthedocs.io/en/latest/OpenScience/OS/BIDS_Overview.html)
 
+BIDS Converter Tools
+* [d2b](https://github.com/d2b-dev/d2b)
+* [HeuDiConv](https://github.com/nipy/heudiconv)
+* [dcm2bids](https://github.com/UNFmontreal/Dcm2Bids)
+* [entire list](https://bids.neuroimaging.io/benefits)
+
 # Day 2
 
 # Day 3
