@@ -50,5 +50,12 @@ BIDS Converter Tools
 #### Establish milestones and issues
 #### Explore report creation implementation
 # Day 4
+* Work on creating report components and a report using nireports
+* Get test datasets onto repository
+* Use BIDS validator (via command line) to validate test datasets
+* Complete pybids tutorial to learn about it's functionality and how we can draw from it to begin steps towards protocol validation
 
 # Day 5
+* Finalize scripts!
+* Push all work to repository! 
+* Present BIDSInspec to Neurohackademy 2024 audience!
